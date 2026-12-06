@@ -1,0 +1,61 @@
+{
+  "kits": [
+    {
+      "id": "youtube_shorts_kit",
+      "name": "YouTube & Shorts Creator Kit",
+      "author": "SliCut Official",
+      "version": "2.1",
+      "min_slicut_version": "3.9.0",
+      "license": "CC0-1.0",
+      "color": "#E53935",
+      "tags": [
+        "youtube",
+        "shorts",
+        "captions",
+        "starter"
+      ],
+      "description": "Official YouTube & Shorts starter kit with punchy captions, motion presets, wipes, SFX, theme, and 9:16 template.",
+      "download_url": "https://raw.githubusercontent.com/itsslikko/Slicut/main/starter_kits/youtube_shorts_kit.slicutpack",
+      "sha256": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "gaming_phonk_kit",
+      "name": "Gaming & Phonk Montage Kit",
+      "author": "SliCut Official",
+      "version": "2.1",
+      "min_slicut_version": "3.9.0",
+      "license": "CC0-1.0",
+      "color": "#FF1E1E",
+      "tags": [
+        "gaming",
+        "phonk",
+        "montage",
+        "starter"
+      ],
+      "description": "Official Gaming & Phonk starter kit with beat-punch motion presets, impact SFX, slash/glitch wipes, and dark AMOLED theme.",
+      "download_url": "https://raw.githubusercontent.com/itsslikko/Slicut/main/starter_kits/gaming_phonk_kit.slicutpack",
+      "sha256": "",
+      "size_bytes": 0
+    },
+    {
+      "id": "cinema_doc_kit",
+      "name": "Cinema & Documentary Kit",
+      "author": "SliCut Official",
+      "version": "2.1",
+      "min_slicut_version": "3.9.0",
+      "license": "CC0-1.0",
+      "color": "#D97706",
+      "tags": [
+        "cinema",
+        "documentary",
+        "luts",
+        "starter"
+      ],
+      "description": "Official Cinema & Documentary starter kit with 4 custom .cube 3D LUTs, riser SFX, iris/curtain wipes, and film color presets.",
+      "download_url": "https://raw.githubusercontent.com/itsslikko/Slicut/main/starter_kits/cinema_doc_kit.slicutpack",
+      "sha256": "",
+      "size_bytes": 0
+    }
+  ]
+}
