@@ -115,6 +115,70 @@
       "download_url": "https://github.com/itsslikko/slicut-kits/releases/download/kits-v1.0/desaturated_cinema_lut_pack.slicutpack",
       "sha256": "68b01ad0515039c2f4c2f1507ef2d5e1b0efe3e9576c43f6bdcd0d5f5ac6ba14",
       "size_bytes": 304347
+    },
+    {
+      "id": "slicut_themes_pack",
+      "name": "SliCut Studio Themes Pack",
+      "author": "SliCut Official",
+      "version": "1.0",
+      "schema_version": 2,
+      "min_slicut_version": "3.9.0",
+      "license": "CC0-1.0",
+      "color": "#8B5CF6",
+      "tags": [
+        "themes",
+        "ui",
+        "amoled",
+        "dark",
+        "studio"
+      ],
+      "description": "6 studio-tuned UI themes: AMOLED Crimson, Midnight Cobalt, Cyber Violet, Studio Charcoal & Amber, Emerald Terminal, and Minimal Monochrome.",
+      "download_url": "https://github.com/itsslikko/slicut-kits/releases/download/kits-v1.1/slicut_themes_pack.slicutpack",
+      "sha256": "76738fcb0ae62bd0a90fade12094bf1db249a7c57709929674499722bc1fc457",
+      "size_bytes": 53116
+    },
+    {
+      "id": "voice_podcast_audio_pack",
+      "name": "Voice & Podcast Audio Pack",
+      "author": "SliCut Official",
+      "version": "1.0",
+      "schema_version": 2,
+      "min_slicut_version": "3.9.0",
+      "license": "CC0-1.0",
+      "color": "#3B82F6",
+      "tags": [
+        "audio",
+        "podcast",
+        "voiceover",
+        "commentary",
+        "sfx"
+      ],
+      "description": "6 broadcast voice Audio FX chains, 4 clean podcast SFX, speaker lower-thirds, and solo/interview project templates.",
+      "download_url": "https://github.com/itsslikko/slicut-kits/releases/download/kits-v1.1/voice_podcast_audio_pack.slicutpack",
+      "sha256": "8035d8f5c7e17e5f8121e7e8d62152023cbc02bbb62a53fe6a4aaca697aedb4c",
+      "size_bytes": 377810
+    },
+    {
+      "id": "anime_high_energy_pack",
+      "name": "Anime & High-Energy Edit Pack",
+      "author": "SliCut Official",
+      "version": "1.0",
+      "schema_version": 2,
+      "min_slicut_version": "3.9.0",
+      "license": "CC0-1.0",
+      "color": "#EF4444",
+      "tags": [
+        "anime",
+        "amv",
+        "montage",
+        "shorts",
+        "fx",
+        "sfx"
+      ],
+      "description": "High-impact beat-flash & RGB split FX stacks, whip-zoom motion presets, bold captions, 5 impact SFX, 4 kinetic wipes, and a 60fps Shorts template.",
+      "download_url": "https://github.com/itsslikko/slicut-kits/releases/download/kits-v1.1/anime_high_energy_pack.slicutpack",
+      "sha256": "4d02967250dae45066f2da67aae03bbcdf00d46cc1994a0d7a012ef60a8596db",
+      "size_bytes": 603435
     }
   ]
 }
