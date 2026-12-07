@@ -56,6 +56,65 @@
       "download_url": "https://raw.githubusercontent.com/itsslikko/Slicut/main/starter_kits/cinema_doc_kit.slicutpack",
       "sha256": "",
       "size_bytes": 0
+    },
+    {
+      "id": "devlog_tutorial_kit",
+      "name": "Devlog & Tutorial Kit",
+      "author": "SliCut Official",
+      "version": "1.0",
+      "min_slicut_version": "3.9.0",
+      "license": "CC0-1.0",
+      "color": "#E53935",
+      "tags": [
+        "devlog",
+        "tutorial",
+        "coding",
+        "tech",
+        "sfx"
+      ],
+      "description": "Clean callouts, step badges, UI click/pop SFX, smooth zoom motion presets, voiceover EQ, and a 1080p 60fps tutorial template.",
+      "download_url": "https://github.com/itsslikko/slicut-kits/releases/download/kits-v1.0/devlog_tutorial_kit.slicutpack",
+      "sha256": "a470cb736010b6603beb8a9629084b2dca46fe7426fa864b0d5881a33f8f4c88",
+      "size_bytes": 59161
+    },
+    {
+      "id": "transitions_wipes_vault",
+      "name": "Transitions & Wipes Vault",
+      "author": "SliCut Official",
+      "version": "1.0",
+      "min_slicut_version": "3.9.0",
+      "license": "CC0-1.0",
+      "color": "#FF2A2A",
+      "tags": [
+        "transitions",
+        "wipes",
+        "sfx",
+        "montage"
+      ],
+      "description": "10 procedural 512x512 luma-matte wipe transitions paired with 4 crisp whip, riser, slice, and sweep SFX.",
+      "download_url": "https://github.com/itsslikko/slicut-kits/releases/download/kits-v1.0/transitions_wipes_vault.slicutpack",
+      "sha256": "809f14437476804b0e900d8203c35df9621f54c06131f41f6b46f70928db0334",
+      "size_bytes": 391060
+    },
+    {
+      "id": "desaturated_cinema_lut_pack",
+      "name": "Desaturated Cinema LUT Pack",
+      "author": "SliCut Official",
+      "version": "1.0",
+      "min_slicut_version": "3.9.0",
+      "license": "CC0-1.0",
+      "color": "#D97706",
+      "tags": [
+        "cinema",
+        "luts",
+        "color-grading",
+        "desaturated",
+        "film"
+      ],
+      "description": "6 custom 17x17x17 .cube 3D LUTs (Steel Desaturated, Dusty Amber 2049, Crimson Noir, Bleach Bypass, Matte Silver B&W, Warm Tungsten) plus film grain, vignette, letterbox, and 24fps template.",
+      "download_url": "https://github.com/itsslikko/slicut-kits/releases/download/kits-v1.0/desaturated_cinema_lut_pack.slicutpack",
+      "sha256": "68b01ad0515039c2f4c2f1507ef2d5e1b0efe3e9576c43f6bdcd0d5f5ac6ba14",
+      "size_bytes": 304347
     }
   ]
 }
