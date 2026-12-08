@@ -179,6 +179,86 @@
       "download_url": "https://github.com/itsslikko/slicut-kits/releases/download/kits-v1.1/anime_high_energy_pack.slicutpack",
       "sha256": "4d02967250dae45066f2da67aae03bbcdf00d46cc1994a0d7a012ef60a8596db",
       "size_bytes": 603435
+    },
+    {
+      "id": "documentary_kit",
+      "name": "Documentary Creator Kit",
+      "author": "SliCut Official",
+      "version": "1.0",
+      "min_slicut_version": "3.9.0",
+      "license": "CC0-1.0",
+      "color": "#C62828",
+      "tags": [
+        "documentary",
+        "archival",
+        "storytelling",
+        "essay",
+        "cinematic"
+      ],
+      "description": "Archival color grades, 16mm grain FX, Ken Burns motion curves, documentary VO chains, evidence callouts & SFX.",
+      "download_url": "https://raw.githubusercontent.com/itsslikko/slicut-kits/main/packs/documentary_kit.slicutpack",
+      "sha256": "5dc45d3e42233540c806f0deb82e49563671e5d0cab665a195aabc5bb8e15147",
+      "size_bytes": 292779
+    },
+    {
+      "id": "tech_review_unboxing_kit",
+      "name": "Tech Review & Unboxing Kit",
+      "author": "SliCut Official",
+      "version": "1.0",
+      "min_slicut_version": "3.9.0",
+      "license": "CC0-1.0",
+      "color": "#E53935",
+      "tags": [
+        "tech",
+        "unboxing",
+        "review",
+        "hardware",
+        "minimal"
+      ],
+      "description": "Clean studio grades, macro sharpen FX, spec callout mographs, smooth slide-in motion, desk mic polish & crisp UI SFX.",
+      "download_url": "https://raw.githubusercontent.com/itsslikko/slicut-kits/main/packs/tech_review_unboxing_kit.slicutpack",
+      "sha256": "5404d0ed1ac285ebb590cbdbbfd8b83f96e7fbc94faa1bd0c545c1b8ef1d4001",
+      "size_bytes": 140911
+    },
+    {
+      "id": "anime_manga_edit_kit",
+      "name": "Anime & Manga Edit Kit",
+      "author": "SliCut Official",
+      "version": "1.0",
+      "min_slicut_version": "3.9.0",
+      "license": "CC0-1.0",
+      "color": "#FF1744",
+      "tags": [
+        "anime",
+        "manga",
+        "amv",
+        "edit",
+        "impact"
+      ],
+      "description": "High-contrast manga ink grades, beat-pulse impact FX, katana slash wipes, slam zoom motion & heavy anime SFX.",
+      "download_url": "https://raw.githubusercontent.com/itsslikko/slicut-kits/main/packs/anime_manga_edit_kit.slicutpack",
+      "sha256": "bb2fa7cbeb0517e396090f657c9363b053a880a24d127974dd2fc09f2216c247",
+      "size_bytes": 329789
+    },
+    {
+      "id": "stream_highlights_kit",
+      "name": "Stream Highlights Kit",
+      "author": "SliCut Official",
+      "version": "1.0",
+      "min_slicut_version": "3.9.0",
+      "license": "CC0-1.0",
+      "color": "#D50000",
+      "tags": [
+        "stream",
+        "gaming",
+        "highlights",
+        "vod",
+        "shorts"
+      ],
+      "description": "Punchy gaming grades, HUD scanline wipes, facecam punch-in zooms, stream voice leveler, word-pop captions & reaction SFX.",
+      "download_url": "https://raw.githubusercontent.com/itsslikko/slicut-kits/main/packs/stream_highlights_kit.slicutpack",
+      "sha256": "71e973ffea5f28c62e99b228d09653ece359e5c28bfc9910bd138f5607c37c9f",
+      "size_bytes": 176626
     }
   ]
 }
